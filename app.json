@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "SUPREME HR",
+    "slug": "supreme-hr",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "scheme": "supremehr",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1F8A5B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "qa.supreme.hr",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Location is required to verify your attendance check-in at the work site."
+      }
+    },
+    "android": {
+      "package": "qa.supreme.hr",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#1F8A5B"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow SUPREME HR to verify your check-in GPS location."
+        }
+      ]
+    ]
+  }
+}
